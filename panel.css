@@ -1,0 +1,305 @@
+#show-sim-panel-btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    margin-bottom: 1rem;
+    font-weight: 700;
+    color: #3B82F6;
+    background-color: rgba(59, 130, 246, 0.1);
+    border: 2px solid rgba(59, 130, 246, 0.3);
+    border-radius: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+#show-sim-panel-btn:hover {
+    background-color: rgba(59, 130, 246, 0.2);
+    border-color: #3B82F6;
+}
+
+#bunq-sim-manager-panel {
+    background-color: #1f2937;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-family: 'Montserrat', sans-serif;
+    color: #F9FAFB;
+    border: 1px solid #4B5563;
+}
+#bunq-sim-manager-panel h3, #bunq-sim-manager-panel h4 {
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: #F9FAFB;
+}
+#bunq-sim-manager-panel h3 { font-size: 1.25rem; }
+#bunq-sim-manager-panel h4 { font-size: 1.1rem; margin-top: 1.5rem; }
+#bunq-sim-manager-panel hr {
+    border: none;
+    height: 1px;
+    background-color: #4B5563;
+    margin: 1.5rem 0;
+}
+.sim-details, .package-item, .history-item {
+    background-color: #374151;
+    padding: 12px 16px;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+    border: 1px solid #4B5563;
+}
+.sim-details { display: flex; justify-content: space-between; align-items: center; }
+.sim-details strong, .package-item strong { font-weight: 600; }
+.sim-details .status, .history-item .status {
+    display: inline-block;
+    padding: 2px 10px;
+    margin-left: 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    background-color: #238647;
+    color: white;
+}
+#country-selector-container, #sim-selector-container { margin-bottom: 1rem; }
+.country-selector {
+    width: 100%;
+    background-color: #374151;
+    color: #F9FAFB;
+    border: 1px solid #4B5563;
+    border-radius: 0.5rem;
+    padding: 0.5rem;
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+}
+.package-item { display: flex; justify-content: space-between; align-items: center; }
+.package-item button {
+    background-color: #3B82F6;
+    color: white;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: none;
+    border-radius: 0.75rem;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.package-item button:hover { background-color: #2563EB; }
+.package-item button:disabled { background-color: #4B5563; cursor: not-allowed; opacity: 0.7; }
+
+.history-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.history-item-header strong {
+    flex-grow: 1;
+}
+.history-item .balance-info {
+    margin: 8px 0;
+}
+.history-item .date-info {
+    font-size: 0.8rem;
+    color: #9CA3AF;
+    margin-top: 4px;
+}
+
+.elite-benefit-badge {
+    display: inline-flex;
+    align-items: center ;
+    vertical-align: middle;
+    margin-top: 8px;
+    margin-bottom: 4px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #ff00aa;
+    background-color: #52404f;
+    border: 1px solid #995788;
+}
+
+.progress-bar {
+    width: 100%;
+    background-color: #4B5563;
+    border-radius: 4px;
+    height: 8px;
+    overflow: hidden;
+    margin-bottom: 4px;
+}
+.progress-bar-inner {
+    height: 100%;
+    background-color: #3B82F6;
+    border-radius: 4px;
+    transition: width 0.5s ease-in-out;
+}
+
+#show-qr-btn {
+    background-color: #10B981;
+    margin-top: 0;
+    color: white;
+    font-weight: 700;
+    font-size: 0.85rem;
+    border: none;
+    border-radius: 0.75rem;
+    padding: 8px 16px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+#show-qr-btn:hover { background-color: #059669; }
+#qr-modal {
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#qr-modal-content {
+    background-color: #1f2937;
+    padding: 20px;
+    border: 1px solid #4B5563;
+    border-radius: 1rem;
+    text-align: center;
+    color: white;
+}
+#qr-modal-content #qrcode {
+    padding: 1rem;
+    background: white;
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+#qr-modal-content h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+#qr-modal-content p {
+    font-size: 12px;
+    margin-top: 10px;
+    word-break: break-all;
+    color: #9CA3AF;
+    line-height: 1.4;
+}
+.qr-info-text {
+    font-size: 0.9rem;
+    color: #9CA3AF;
+    margin-top: 1rem;
+    margin-bottom: 0;
+    max-width: 256px;
+    line-height: 1.4;
+}
+
+.bunq-toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    z-index: 10000;
+    transform: translateX(120%);
+    opacity: 0;
+    transition: transform 0.4s ease-in-out, opacity 0.4s ease-in-out;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.bunq-toast.show {
+    transform: translateX(0);
+    opacity: 1;
+}
+.bunq-toast.toast-success {
+    background-color: #10B981;
+    border-left: 5px solid #059669;
+}
+.bunq-toast.toast-error {
+    background-color: #EF4444;
+    border-left: 5px solid #DC2626;
+}
+
+#bunq-confirm-modal {
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#bunq-confirm-content {
+    background-color: #1f2937;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    border: 1px solid #4B5563;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+#bunq-confirm-content h3 {
+    margin-top: 0;
+    font-size: 1.25rem;
+}
+#bunq-confirm-message {
+    margin: 0.5rem 0 1.5rem 0;
+    color: #D1D5DB;
+    line-height: 1.5;
+}
+#bunq-confirm-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.bunq-confirm-btn {
+    flex-grow: 1;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s, opacity 0.2s;
+}
+.bunq-confirm-btn.primary {
+    background-color: #3B82F6;
+    color: white;
+}
+.bunq-confirm-btn.primary:hover {
+    background-color: #2563EB;
+}
+#bunq-confirm-cancel {
+    background-color: #4B5563;
+    color: #F9FAFB;
+}
+#bunq-confirm-cancel:hover {
+    background-color: #6B7280;
+}
+
+#add-sim-btn {
+    width: 100%;
+    background-color: #10B981;
+    color: white;
+    font-weight: 700;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.75rem;
+    padding: 12px 18px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+#add-sim-btn:hover {
+    background-color: #059669;
+}
+#add-sim-btn:disabled {
+    background-color: #4B5563;
+    cursor: not-allowed;
+    opacity: 0.7;
+}

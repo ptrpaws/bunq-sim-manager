@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "eSIM Manager for Bunq",
+  "version": "0.0.0",
+  "description": "Adds a SIM management panel to the bunq web interface to view and manage your eSIM",
+  "host_permissions": [
+    "https://web.bunq.com/*",
+    "https://api.web.bunq.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://web.bunq.com/*"],
+      "js": ["lib/qrcode.min.js", "content.js"],
+      "css": ["panel.css"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["lib/qrcode.min.js"],
+      "matches": ["https://web.bunq.com/*"]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self';"
+  },
+  "icons": {
+
+  }
+}
